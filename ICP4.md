@@ -6,6 +6,9 @@
 ![](https://github.com/sandy777deep/Mobile/blob/master/ICP_4/image/screen1.PNG)
 ## Task1
 ![](https://github.com/sandy777deep/Mobile/blob/master/ICP_4/image/Task1_code.PNG)
+![](https://github.com/sandy777deep/Mobile/blob/master/ICP_4/image/Task1_code2.PNG)
+![](https://github.com/sandy777deep/Mobile/blob/master/ICP_4/image/Task1_code3.PNG)
+![](https://github.com/sandy777deep/Mobile/blob/master/ICP_4/image/Task1_code4.PNG)
 ## Output
 ![](https://github.com/sandy777deep/Mobile/blob/master/ICP_4/image/Task1.PNG)
 
