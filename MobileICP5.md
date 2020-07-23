@@ -15,5 +15,5 @@
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/sqlite/pics/save.PNG)
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/sqlite/pics/search.PNG)
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/sqlite/pics/updated.PNG)
-![](https://github.com/sandy777deep/Mobile/blob/master/icp5/sqlite/pics/post delete.PNG)
+![](https://github.com/sandy777deep/Mobile/blob/master/icp5/sqlite/pics/post%20delete.PNG)
 
