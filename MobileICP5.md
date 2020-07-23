@@ -31,5 +31,12 @@
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/Login_code2.PNG)
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/Login_code3.PNG)
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/UI.PNG)
-Output
+# Output
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/lOGIN.PNG)
+
+![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/home_code1.PNG)
+![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/home_code2.PNG)
+![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/home_code3.PNG)
+![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/home_code4.PNG)
+# Output
+![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/LOGGEDIN%20AND%20SIGNOUT%20BUTTON.PNG)
