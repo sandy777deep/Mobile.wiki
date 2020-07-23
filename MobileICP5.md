@@ -23,3 +23,13 @@
 # POST DELETE
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/sqlite/pics/post%20delete.PNG)
 
+# TASK2 FIREBASE
+## CODE
+[https://github.com/sandy777deep/Mobile/tree/master/icp5/firebase](https://github.com/sandy777deep/Mobile/tree/master/icp5/firebase)
+
+![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/Login_code.PNG)
+![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/Login_code2.PNG)
+![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/Login_code3.PNG)
+![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/UI.PNG)
+Output
+![](https://github.com/sandy777deep/Mobile/blob/master/icp5/firebase/pics/lOGIN.PNG)
