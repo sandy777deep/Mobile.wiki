@@ -10,10 +10,16 @@
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/sqlite/pics/employee_code4.PNG)
 
 ## output
+# UI
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/sqlite/pics/UI.PNG)
+# fUNCTIONALITIES
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/sqlite/pics/updateanddeletefunctionality.PNG)
+# SAVE
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/sqlite/pics/save.PNG)
+# SEARCH
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/sqlite/pics/search.PNG)
+# UPDATED
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/sqlite/pics/updated.PNG)
+# POST DELETE
 ![](https://github.com/sandy777deep/Mobile/blob/master/icp5/sqlite/pics/post%20delete.PNG)
 
